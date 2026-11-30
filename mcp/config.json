@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "zillow-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server@0.23.0",
+        "--tools",
+        "deepmine/zillow-scraper",
+        "--no-telemetry-enabled"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "repo": "zillow-scraper",
+  "actor": "deepmine/zillow-scraper",
+  "homepage": "https://apify.com/deepmine/zillow-scraper",
+  "description": "Zillow Scraper via Apify, with Python, Node.js, curl, MCP, and n8n examples.",
+  "topics": [
+    "zillow-scraper",
+    "zillow-api",
+    "property-listings",
+    "real-estate-data",
+    "apify-actor",
+    "web-scraping",
+    "mcp-server",
+    "n8n-workflow"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "actor": "deepmine/zillow-scraper",
+  "verifiedOnUtc": "2026-11-30",
+  "defaultBuild": "0.5.7",
+  "inputFields": [
+    "locations",
+    "listingType",
+    "maxResults",
+    "includeDetails"
+  ],
+  "outputFields": {
+    "zpid": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "propertyUrl": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "address": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "priceUsd": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "beds": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "baths": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "pricingEffectiveSince": "2026-11-21T22:51:11.000Z",
+  "events": [
+    {
+      "key": "apify-default-dataset-item",
+      "name": "Property",
+      "description": "One property delivered to the dataset (from a search, or with details). If a completed run confirms nothing matched any input, one no-results row is charged at the same rate instead.",
+      "usdPerEvent": {
+        "FREE": "0.00089",
+        "BRONZE": "0.00089",
+        "SILVER": "0.00088",
+        "GOLD": "0.00018",
+        "PLATINUM": "0.00018",
+        "DIAMOND": "0.00018"
+      }
+    },
+    {
+      "key": "property-details",
+      "name": "Property details",
+      "description": "Add-on for a property delivered with its details (price and tax history, schools, Zestimate, HOA, description, photos), charged on top of the property.",
+      "usdPerEvent": {
+        "flat": "0.0015"
+      }
+    }
+  ]
+}
